@@ -5,7 +5,7 @@ Notas de estudo de Paulo João Martins, professor de Ciência da Computação, r
 ## Documentos
 
 - [Markdown](markdown.md) — o que é, para que serve e por que usar.
-- Python — documento separado, em preparação a partir das minhas anotações de estudo.
+- [Python](python.md) — primeiros passos: instalação conferida, primeiro comando, modo interativo e dicas para quem está começando.
 
 ## Páginas que recomendo para iniciantes
 
